@@ -83,7 +83,7 @@ OpenCode:
 
 ```
 Install Goal Ledger. Using git with my existing credentials (do not download
-raw files or archives), clone https://github.com/jpbaking/goal-ledger
+raw files or archives), clone https://github.com/AgentTooling/goal-ledger
 at tag v6.0.0 with --depth 1 into a new temporary directory outside any
 project. Then read AGENT-INSTALL.md from that clone and follow it exactly.
 Merge with—never blindly overwrite—any existing global instruction files, ask

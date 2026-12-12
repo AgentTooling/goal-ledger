@@ -11,7 +11,7 @@ per-project footprint is the `.goal-ledger/` directory the skills create
 during use, a **committed, git-tracked execution record** (never gitignore
 it).
 
-Source remote: `https://github.com/jpbaking/goal-ledger`. If the user named a fork, mirror, enterprise host,
+Source remote: `https://github.com/AgentTooling/goal-ledger`. If the user named a fork, mirror, enterprise host,
 SSH remote, or tag, substitute it everywhere below.
 
 Acquire sources **only with `git` or `gh`**, using the user's existing
